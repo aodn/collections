@@ -14,6 +14,16 @@
     # `<YYYYmmddTHHMMSSZ>`
     '^IMOS/SRS/OC/gridded/(?:aqua|noaa20|snpp|seawifs)/(?:P1D|P1H)/(?:19|20)\d{2}/\d{2}/(?:A|N|V|S|J)\.(?:P1D|P1H)\.(\d{8}T\d{6}Z)'
 
+  __SRS_Surface_Waves_start_date_pattern__: &__SRS_Surface_Waves_start_date_pattern__
+    # Beginning `IMOS/SRS/Surface-Waves/SAR`
+    # `REALTIME|DELAYED`
+    # `SENTINAL-<n><A|B|C|D>`
+    # `<year>`
+    # `<month>`
+    # `IMOS_SRS-Surface-Waves_W_`
+    # `<yyyymmddTHHMMSSZ>`
+    '^IMOS/SRS/Surface-Waves/SAR/(?:REALTIME|DELAYED)/SENTINEL-\d(?:A|B|C|D)/\d{4}/\d{2}/IMOS_SRS-Surface-Waves_W_(\d{8}T\d{6}Z)_.*\.nc$'
+
 name: imos-data
 collections:
 - metadata_uuid: e1f2476a-b801-4a1f-9fbe-727b4f76f726
@@ -1037,6 +1047,7 @@ collections:
       - Delayed mode data
     physical_datasets:
     - type: object
+      start_date_pattern: *__SRS_Surface_Waves_start_date_pattern__
       patterns:
       - ^IMOS/SRS/Surface-Waves/SAR/DELAYED/.*\.nc$
   tags:
@@ -1050,6 +1061,7 @@ collections:
       - Near real-time data
     physical_datasets:
     - type: object
+      start_date_pattern: *__SRS_Surface_Waves_start_date_pattern__
       patterns:
       - ^IMOS/SRS/Surface-Waves/SAR/REALTIME/.*\.nc$
   tags:
