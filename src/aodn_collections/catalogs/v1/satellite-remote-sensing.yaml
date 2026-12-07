@@ -22,6 +22,7 @@ collections:
   - name: IMOS - AusTemp - Degree Heating Days product
     physical_datasets:
     - type: object
+      start_date_pattern: '^IMOS/SRS/AusTemp/dhd/\d{4}/(\d{8})_IMOS_AusTemp-degree-heating-day_AUS_fv02\.nc$'
       patterns:
       - ^IMOS/SRS/AusTemp/dhd/.*\.nc$
   tags:
@@ -35,6 +36,7 @@ collections:
       metrics for the Australian Coast
     physical_datasets:
     - type: object
+      start_date_pattern: '^IMOS/SRS/AusTemp/Marine-Heatwave/\d{4}/(\d{8})_IMOS_AusTemp-marine-heatwave_AUS_fv02\.nc$'
       patterns:
       - ^IMOS/SRS/AusTemp/Marine-Heatwave/.*\.nc$
   tags:
@@ -46,6 +48,7 @@ collections:
   - name: IMOS - AusTemp - Sea Surface Temperature
     physical_datasets:
     - type: object
+      start_date_pattern: '^IMOS/SRS/AusTemp/ssta/\d{4}/(\d{8})_IMOS_AusTemp-sst-anomaly_AUS_fv02\.nc$'
       patterns:
       - ^IMOS/SRS/AusTemp/ssta/.*\.nc$
   tags:
