@@ -312,14 +312,24 @@ collections:
   name: IMOS - Satellite Remote Sensing - Ocean Colour - Ships of Opportunity - Radiometer
     Sub-Facility
   logical_datasets:
-  - name: IMOS - Satellite Remote Sensing - Ocean Colour - Ships of Opportunity -
-      Radiometer Sub-Facility
+  - name: Radiometer - VLHJ Southern Surveyor - FV01
+    id: radiometer-vlhj-southern-surveyor-fv01
     physical_datasets:
     - type: object
       patterns:
-      - ^IMOS/SRS/OC/radiometer/VMQ9273_Solander/.*FV01.*\.nc$
-      - ^IMOS/SRS/OC/radiometer/VLHJ_Southern-Surveyor/.*FV01.*\.nc$
-      - ^IMOS/SRS/OC/radiometer/.*FV02.*\.nc$
+      - ^IMOS/SRS/OC/radiometer/VLHJ_Southern-Surveyor/\d{4}/IMOS_SRS-OC.*FV01.*\.nc$
+  - name: Radiometer - VMQ9273 Solander - FV01
+    id: radiometer-vmq9273-solander-fv01
+    physical_datasets:
+    - type: object
+      patterns:
+      - ^IMOS/SRS/OC/radiometer/VMQ9273_Solander/\d{4}/IMOS_SRS-OC.*FV01.*\.nc$
+  - name: Radiometer - VMQ9273 Solander - FV02
+    id: radiometer-vmq9273-solander-fv02
+    physical_datasets:
+    - type: object
+      patterns:
+      - ^IMOS/SRS/OC/radiometer/VMQ9273_Solander/\d{4}/fv02-products/IMOS_SRS-OC.*FV02.*\.nc$
   tags:
   - SRS
   - radiance
