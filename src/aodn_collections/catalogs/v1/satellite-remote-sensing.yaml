@@ -334,7 +334,7 @@ collections:
       patterns:
       - ^IMOS/SRS/OC/LJCO/DALEC/.*FV01.*\.nc$
   - name: DALEC - FV02
-    id: dalev-fv02
+    id: dalec-fv02
     physical_datasets:
     - type: object
       patterns:
