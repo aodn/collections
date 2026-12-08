@@ -24,6 +24,16 @@
     # `<yyyymmddTHHMMSSZ>`
     '^IMOS/SRS/Surface-Waves/SAR/(?:REALTIME|DELAYED)/SENTINEL-\d(?:A|B|C|D)/\d{4}/\d{2}/IMOS_SRS-Surface-Waves_W_(\d{8}T\d{6}Z)_.*\.nc$'
 
+
+
+  __SRS_OC_BODBAW_start_date_pattern__: &__SRS_OC_BODBAW_start_date_pattern__
+    # Beginning `IMOS/SRS/OC/BODBAW`
+    # `<id>`
+    # `absorption|backscattering|pigment|suspended_matter`
+    # `IMOS_SRS-OC-BODBAW_X_`
+    # `<yyyymmddTHHMMSSZ>`
+    '^IMOS/SRS/OC/BODBAW/.+/(?:absorption|backscattering|pigment|suspended_matter)/IMOS_SRS-OC-BODBAW_X_(\d{8}T\d{6}Z)_.*\.nc$'
+
 name: imos-data
 collections:
 - metadata_uuid: e1f2476a-b801-4a1f-9fbe-727b4f76f726
@@ -309,15 +319,30 @@ collections:
   name: IMOS - Satellite Remote Sensing - Ocean Colour - Bio Optical Database of Australian
     Waters
   logical_datasets:
-  - name: IMOS - Satellite Remote Sensing - Ocean Colour - Bio Optical Database of
-      Australian Waters
+  - name: BODBAW - Absorption
     physical_datasets:
     - type: object
+      start_date_pattern: *__SRS_OC_BODBAW_start_date_pattern__
       patterns:
-      - ^IMOS/SRS/OC/BODBAW/.*absorption.*\.nc$
-      - ^IMOS/SRS/OC/BODBAW/.*backscattering.*\.nc$
-      - ^IMOS/SRS/OC/BODBAW/.*pigment.*\.nc$
-      - ^IMOS/SRS/OC/BODBAW/.*suspended_matter.*\.nc$
+      - ^IMOS/SRS/OC/BODBAW/.*/absorption/.*\.nc$
+  - name: BODBAW - Backscattering
+    physical_datasets:
+    - type: object
+      start_date_pattern: *__SRS_OC_BODBAW_start_date_pattern__
+      patterns:
+      - ^IMOS/SRS/OC/BODBAW/.*/backscattering/.*\.nc$
+  - name: BODBAW - Pigment
+    physical_datasets:
+    - type: object
+      start_date_pattern: *__SRS_OC_BODBAW_start_date_pattern__
+      patterns:
+      - ^IMOS/SRS/OC/BODBAW/.*/pigment/.*\.nc$
+  - name: BODBAW - Suspended Matter
+    physical_datasets:
+    - type: object
+      start_date_pattern: *__SRS_OC_BODBAW_start_date_pattern__
+      patterns:
+      - ^IMOS/SRS/OC/BODBAW/.*/suspended_matter/.*\.nc$
   tags:
   - SRS
   - BODBAW
