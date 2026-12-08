@@ -320,24 +320,28 @@ collections:
     Waters
   logical_datasets:
   - name: BODBAW - Absorption
+    id: bodbaw-absorption
     physical_datasets:
     - type: object
       start_date_pattern: *__SRS_OC_BODBAW_start_date_pattern__
       patterns:
       - ^IMOS/SRS/OC/BODBAW/.*/absorption/.*\.nc$
   - name: BODBAW - Backscattering
+    id: bodbaw-backscattering
     physical_datasets:
     - type: object
       start_date_pattern: *__SRS_OC_BODBAW_start_date_pattern__
       patterns:
       - ^IMOS/SRS/OC/BODBAW/.*/backscattering/.*\.nc$
   - name: BODBAW - Pigment
+    id: bodbaw-pigment
     physical_datasets:
     - type: object
       start_date_pattern: *__SRS_OC_BODBAW_start_date_pattern__
       patterns:
       - ^IMOS/SRS/OC/BODBAW/.*/pigment/.*\.nc$
   - name: BODBAW - Suspended Matter
+    id: bodbaw-suspended-matter
     physical_datasets:
     - type: object
       start_date_pattern: *__SRS_OC_BODBAW_start_date_pattern__
