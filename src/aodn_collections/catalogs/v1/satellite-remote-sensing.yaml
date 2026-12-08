@@ -379,24 +379,89 @@ collections:
   name: IMOS - Satellite Remote Sensing - Ocean Colour Sub-Facility - Lucinda Jetty
     Coastal Observatory (LJCO)
   logical_datasets:
-  - name: IMOS - Satellite Remote Sensing - Ocean Colour Sub-Facility - Lucinda Jetty
-      Coastal Observatory (LJCO)
+  - name: DALEC - FV01
+    id: dalec-fv01
     physical_datasets:
     - type: object
       patterns:
       - ^IMOS/SRS/OC/LJCO/DALEC/.*FV01.*\.nc$
+  - name: DALEC - FV02
+    id: dalec-fv02
+    physical_datasets:
+    - type: object
+      patterns:
       - ^IMOS/SRS/OC/LJCO/DALEC/.*FV02.*\.nc$
+  - name: HyperOCR - daily - FV01
+    id: hyperocr-daily-fv01
+    physical_datasets:
+    - type: object
+      patterns:
       - ^IMOS/SRS/OC/LJCO/HyperOCR-daily/.*FV01.*\.nc$
+  - name: HyperOCR - daily - FV02
+    id: hyperocr-daily-fv02
+    physical_datasets:
+    - type: object
+      patterns:
       - ^IMOS/SRS/OC/LJCO/HyperOCR-daily/.*FV02.*\.nc$
+  - name: HyperOCR - hourly - FV01
+    id: hyperocr-hourly-fv01
+    physical_datasets:
+    - type: object
+      patterns:
       - ^IMOS/SRS/OC/LJCO/HyperOCR-hourly/.*FV01.*\.nc$
+  - name: HyperOCR - hourly - FV02
+    id: hyperocr-hourly-fv02
+    physical_datasets:
+    - type: object
+      patterns:
       - ^IMOS/SRS/OC/LJCO/HyperOCR-hourly/.*FV02.*\.nc$
+  - name: ACS - daily
+    id: acs-daily
+    physical_datasets:
+    - type: object
+      patterns:
       - ^IMOS/SRS/OC/LJCO/ACS-daily/.*\.nc$
+  - name: ACS - hourly
+    id: acs-hourly
+    physical_datasets:
+    - type: object
+      patterns:
       - ^IMOS/SRS/OC/LJCO/ACS-hourly/.*\.nc$
+  - name: BB9 - daily
+    id: bb9-daily
+    physical_datasets:
+    - type: object
+      patterns:
       - ^IMOS/SRS/OC/LJCO/BB9-daily/.*\.nc$
+  - name: BB9 - hourly
+    id: bb9-hourly
+    physical_datasets:
+    - type: object
+      patterns:
       - ^IMOS/SRS/OC/LJCO/BB9-hourly/.*\.nc$
+  - name: EcoTriplet - daily
+    id: ecotriplet-daily
+    physical_datasets:
+    - type: object
+      patterns:
       - ^IMOS/SRS/OC/LJCO/EcoTriplet-daily/.*\.nc$
+  - name: EcoTriplet - hourly
+    id: ecotriplet-hourly
+    physical_datasets:
+    - type: object
+      patterns:
       - ^IMOS/SRS/OC/LJCO/EcoTriplet-hourly/.*\.nc$
+  - name: WQM - daily
+    id: wqm-daily
+    physical_datasets:
+    - type: object
+      patterns:
       - ^IMOS/SRS/OC/LJCO/WQM-daily/.*\.nc$
+  - name: WQM - hourly
+    id: wqm-hourly
+    physical_datasets:
+    - type: object
+      patterns:
       - ^IMOS/SRS/OC/LJCO/WQM-hourly/.*\.nc$
   tags:
   - SRS
